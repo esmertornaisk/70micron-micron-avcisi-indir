@@ -18,6 +18,6 @@ Windows 10 ve 11'de çalışır. İmzasız bir program olduğu için Windows Sma
 açılışta uyarı gösterebilir: **Ek bilgi → Yine de çalıştır**.
 
 Kurulum gerektirmeyen tarayıcı sürümü (Android telefona ve iPhone'a uygulama olarak da kurulur):
-**[www.70micron.com/araclar/micron-avcisi](https://www.70micron.com/araclar/micron-avcisi/)**
+**[www.70micron.com/eglence/micron-avcisi](https://www.70micron.com/eglence/micron-avcisi/)**
 
 © 70Micron · www.70micron.com
